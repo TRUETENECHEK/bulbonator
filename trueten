@@ -17,3 +17,30 @@ class hui:
 a = hui()
 a.ggg()
 print (a)
+
+
+
+file = open ('ggg.txt', 'w')
+file.write ('Hi, how are you')
+file. close ()
+
+file = open ('ggg.txt', 'r')
+f = file.read ()
+print (f[::2])
+
+
+with open('hhh.txt', 'w') as fil:
+    fil.write('python tututututu')
+
+with open('hhh.txt', 'r') as fil:
+    print(fil.read())
+
+
+
+heart_rate = 60
+denominator = 0
+try:
+    new_heart_rate = heart_rate / denominator
+    print(f'Новая ЧСС: {new_heart_rate}')
+except:
+    print('Не делите, пожалуйста, на ноль')
