@@ -1,0 +1,19 @@
+class hui:
+    def ggg(self):
+        self.id = input ('name')
+        self.l = float(input ('length'))
+        self.r = float(input ('radius'))
+        self.d = self.r * 2
+        if self.l>15:
+            self.len = ('большой хуй')
+        else:
+            self.len = ('кто здесь?')
+        if self.d<4:
+            self.di = ('толстые яйца')
+        else:
+            self.di = ('странно и совсем не пахнет')
+        print (f'wuw  {self.len}, {self.di}')
+        return self
+a = hui()
+a.ggg()
+print (a)
